@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carrito - ProtectoStore</title>
+  <link rel="stylesheet" href="css/cart.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">Protecto<span>Store</span></a>
+
+    <nav class="main-nav">
+      <a href="index.html">Lobby</a>
+      <a href="shop.html">Tienda</a>
+    </nav>
+  </header>
+
+  <main class="cart-layout">
+
+    <!-- ------------------- IZQUIERDA ------------------- -->
+    <section class="cart-products-card">
+
+      <h2 class="cart-title">
+        Productos <span class="ml-full">⚡ FULL</span>
+      </h2>
+
+      <div id="cartItems" class="cart-item-box">
+        <!-- JS insertará los productos aquí -->
+      </div>
+
+      <div class="shipping-box">
+        <h3>Envío</h3>
+        <div class="shipping-bar">
+          <div class="bar-fill"></div>
+        </div>
+        <p class="shipping-text">Envío gratis</p>
+      </div>
+
+    </section>
+
+    <!-- ------------------- DERECHA ------------------- -->
+    <aside class="cart-summary-card">
+
+      <h3 class="summary-title">Resumen de compra</h3>
+
+      <div class="summary-body">
+
+        <div class="summary-row">
+          <span>Producto</span>
+          <span id="summaryProductPrice">$0.00</span>
+        </div>
+
+        <div class="summary-row">
+          <span>Envío</span>
+          <span class="green">Gratis</span>
+        </div>
+
+      </div>
+
+      <div class="summary-total">
+        <span>Total</span>
+        <span id="cartTotal" class="total-price">$0.00</span>
+      </div>
+
+      <button class="btn-pay" id="payButton">Continuar compra</button>
+
+    </aside>
+
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
